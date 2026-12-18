@@ -74,11 +74,9 @@ status:    building in the dark, shipping into the light
 <img src="./assets/kh/cmd-tab.png" width="165" alt="COMMAND"/>
 
 <details>
-<summary><picture><img src="./assets/kh/menu-glove.png" width="44" align="absmiddle" alt="cursor"/></picture> <picture><img src="./assets/kh/cmd-attack.png" width="460" align="absmiddle" alt="ATTACK · what I am building"/></picture></summary>
+<summary><picture><img src="./assets/kh/cmd-attack.png" width="460" align="absmiddle" alt="ATTACK · what I am building"/></picture></summary>
 
-<br/>
-
-**Current quest**
+<picture><img src="./assets/kh/menu-glove.png" width="40" align="absmiddle" alt="cursor"/></picture> &nbsp;**Current quest**
 
 - Python tools and automations
 - Turning ideas into scripts that actually run
@@ -87,11 +85,9 @@ status:    building in the dark, shipping into the light
 </details>
 
 <details>
-<summary><picture><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/></picture> <picture><img src="./assets/kh/cmd-magic.png" width="460" align="absmiddle" alt="MAGIC · what I am learning"/></picture></summary>
+<summary><picture><img src="./assets/kh/cmd-magic.png" width="460" align="absmiddle" alt="MAGIC · what I am learning"/></picture></summary>
 
-<br/>
-
-**Spells I'm learning**
+<picture><img src="./assets/kh/menu-glove.png" width="40" align="absmiddle" alt="cursor"/></picture> &nbsp;**Spells I'm learning**
 
 <img src="./assets/kh/m-fire.png" width="30" align="absmiddle"/> &nbsp;**Fire** · Python, deeper every day<br/>
 <img src="./assets/kh/m-thunder.png" width="30" align="absmiddle"/> &nbsp;**Thunder** · automation<br/>
@@ -101,9 +97,9 @@ status:    building in the dark, shipping into the light
 </details>
 
 <details>
-<summary><picture><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/></picture> <picture><img src="./assets/kh/cmd-items.png" width="460" align="absmiddle" alt="ITEMS · my setup"/></picture></summary>
+<summary><picture><img src="./assets/kh/cmd-items.png" width="460" align="absmiddle" alt="ITEMS · my setup"/></picture></summary>
 
-<br/>
+<picture><img src="./assets/kh/menu-glove.png" width="40" align="absmiddle" alt="cursor"/></picture> &nbsp;**Inventory**
 
 ```yaml
 editor:    Visual Studio Code
@@ -115,11 +111,9 @@ style:     vibe coding, with AI at my side
 </details>
 
 <details>
-<summary><picture><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/></picture> <picture><img src="./assets/kh/cmd-save.png" width="460" align="absmiddle" alt="SAVE · find me"/></picture></summary>
+<summary><picture><img src="./assets/kh/cmd-save.png" width="460" align="absmiddle" alt="SAVE · find me"/></picture></summary>
 
-<br/>
-
-**Save point**
+<picture><img src="./assets/kh/menu-glove.png" width="40" align="absmiddle" alt="cursor"/></picture> &nbsp;**Save point**
 
 - GitHub · [@SaixTheNobody](https://github.com/SaixTheNobody)
 - X · [@SaixTheNobody](https://x.com/SaixTheNobody)

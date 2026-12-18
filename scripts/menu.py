@@ -1,6 +1,6 @@
 """Genera il menu dei comandi (sezione 7) nel README e le quattro pagine in menu/.
 
-Ogni voce si apre e si chiude nel profilo; il guanto di KH indica ATTACK. Per cambiare un testo modifica CONTENUTI qui sotto e rilancia:
+Ogni voce si apre e si chiude nel profilo; la mano di KH compare nella voce aperta. Per cambiare un testo modifica CONTENUTI qui sotto e rilancia:
 
   python3 scripts/menu.py
 """
@@ -16,15 +16,18 @@ VOCI = [  # (file, immagine del pulsante, testo alternativo)
     ("save", "cmd-save", "SAVE · find me"),
 ]
 
-CONTENUTI = {
-    "attack": """**Current quest**
+TITOLI = {  # il titolo dentro la voce aperta, con la mano accanto
+    "attack": "Current quest",
+    "magic": "Spells I'm learning",
+    "items": "Inventory",
+    "save": "Save point",
+}
 
-- Python tools and automations
+CONTENUTI = {
+    "attack": """- Python tools and automations
 - Turning ideas into scripts that actually run
 - Most battles happen in private repos""",
-    "magic": """**Spells I'm learning**
-
-<img src="{a}m-fire.png" width="30" align="absmiddle"/> &nbsp;**Fire** · Python, deeper every day<br/>
+    "magic": """<img src="{a}m-fire.png" width="30" align="absmiddle"/> &nbsp;**Fire** · Python, deeper every day<br/>
 <img src="{a}m-thunder.png" width="30" align="absmiddle"/> &nbsp;**Thunder** · automation<br/>
 <img src="{a}m-blizzard.png" width="30" align="absmiddle"/> &nbsp;**Blizzard** · working with data<br/>
 <img src="{a}m-cure.png" width="30" align="absmiddle"/> &nbsp;**Cure** · debugging and tests""",
@@ -34,23 +37,23 @@ os:        macOS · Windows
 vcs:       Git + GitHub
 style:     vibe coding, with AI at my side
 ```""",
-    "save": f"""**Save point**
-
-- GitHub · [@{USER}](https://github.com/{USER})
+    "save": f"""- GitHub · [@{USER}](https://github.com/{USER})
 - X · [@{USER}](https://x.com/{USER})""",
 }
 
 
 def menu(a="./assets/kh/"):
-    """Il menu con le voci apribili; il guanto di KH indica ATTACK, come nel gioco."""
+    """Il menu con le voci apribili; la mano di KH compare dentro la voce aperta.
+
+    Le immagini stanno dentro <picture>: così GitHub non le trasforma in link
+    e il clic sul pulsante apre la voce."""
     righe = [f'<img src="{a}cmd-tab.png" width="165" alt="COMMAND"/>', ""]
     for f, img, alt in VOCI:
-        mano = (f'<img src="{a}menu-glove.png" width="44" align="absmiddle" alt="cursor"/>'
-                if f == "attack" else f'<img src="{a}spacer.png" width="44" align="absmiddle" alt=""/>')
-        # <picture>: così GitHub non trasforma le immagini in link e il clic apre la voce.
         righe += ["<details>",
-                  f'<summary><picture>{mano}</picture> <picture><img src="{a}{img}.png" width="460" align="absmiddle" alt="{alt}"/></picture></summary>',
-                  "", "<br/>", "", CONTENUTI[f].format(a=a), "", "</details>", ""]
+                  f'<summary><picture><img src="{a}{img}.png" width="460" align="absmiddle" alt="{alt}"/></picture></summary>',
+                  "",
+                  f'<picture><img src="{a}menu-glove.png" width="40" align="absmiddle" alt="cursor"/></picture> &nbsp;**{TITOLI[f]}**',
+                  "", CONTENUTI[f].format(a=a), "", "</details>", ""]
     return "\n".join(righe)
 
 
