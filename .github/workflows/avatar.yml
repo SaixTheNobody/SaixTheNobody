@@ -1,0 +1,25 @@
+# Aggiorna la foto profilo nella scena del computer (assets/pc-saix.svg).
+# GitHub non avvisa quando cambi la foto, quindi ogni ora controlla se è cambiata:
+# se è uguale non fa niente, se è nuova la mette nella scena con un commit.
+# Si può avviare anche a mano: Actions → "Aggiorna foto profilo" → Run workflow.
+name: Aggiorna foto profilo
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: avatar
+jobs:
+  avatar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/avatar.py
+      - run: |
+          git add assets/pc-saix.svg
+          if git diff --cached --quiet; then echo "Foto invariata, niente da fare"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aggiorna la foto profilo nella scena del computer"
+          git push
