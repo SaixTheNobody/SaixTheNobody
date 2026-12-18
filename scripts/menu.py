@@ -47,8 +47,9 @@ def menu(a="./assets/kh/"):
     for f, img, alt in VOCI:
         mano = (f'<img src="{a}menu-glove.png" width="44" align="absmiddle" alt="cursor"/>'
                 if f == "attack" else f'<img src="{a}spacer.png" width="44" align="absmiddle" alt=""/>')
+        # <picture>: così GitHub non trasforma le immagini in link e il clic apre la voce.
         righe += ["<details>",
-                  f'<summary>{mano} <img src="{a}{img}.png" width="460" align="absmiddle" alt="{alt}"/></summary>',
+                  f'<summary><picture>{mano}</picture> <picture><img src="{a}{img}.png" width="460" align="absmiddle" alt="{alt}"/></picture></summary>',
                   "", "<br/>", "", CONTENUTI[f].format(a=a), "", "</details>", ""]
     return "\n".join(righe)
 

@@ -74,7 +74,7 @@ status:    building in the dark, shipping into the light
 <img src="./assets/kh/cmd-tab.png" width="165" alt="COMMAND"/>
 
 <details>
-<summary><img src="./assets/kh/menu-glove.png" width="44" align="absmiddle" alt="cursor"/> <img src="./assets/kh/cmd-attack.png" width="460" align="absmiddle" alt="ATTACK · what I am building"/></summary>
+<summary><picture><img src="./assets/kh/menu-glove.png" width="44" align="absmiddle" alt="cursor"/></picture> <picture><img src="./assets/kh/cmd-attack.png" width="460" align="absmiddle" alt="ATTACK · what I am building"/></picture></summary>
 
 <br/>
 
@@ -87,7 +87,7 @@ status:    building in the dark, shipping into the light
 </details>
 
 <details>
-<summary><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/> <img src="./assets/kh/cmd-magic.png" width="460" align="absmiddle" alt="MAGIC · what I am learning"/></summary>
+<summary><picture><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/></picture> <picture><img src="./assets/kh/cmd-magic.png" width="460" align="absmiddle" alt="MAGIC · what I am learning"/></picture></summary>
 
 <br/>
 
@@ -101,7 +101,7 @@ status:    building in the dark, shipping into the light
 </details>
 
 <details>
-<summary><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/> <img src="./assets/kh/cmd-items.png" width="460" align="absmiddle" alt="ITEMS · my setup"/></summary>
+<summary><picture><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/></picture> <picture><img src="./assets/kh/cmd-items.png" width="460" align="absmiddle" alt="ITEMS · my setup"/></picture></summary>
 
 <br/>
 
@@ -115,7 +115,7 @@ style:     vibe coding, with AI at my side
 </details>
 
 <details>
-<summary><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/> <img src="./assets/kh/cmd-save.png" width="460" align="absmiddle" alt="SAVE · find me"/></summary>
+<summary><picture><img src="./assets/kh/spacer.png" width="44" align="absmiddle" alt=""/></picture> <picture><img src="./assets/kh/cmd-save.png" width="460" align="absmiddle" alt="SAVE · find me"/></picture></summary>
 
 <br/>
 
